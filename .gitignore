@@ -1,0 +1,21 @@
+# Personal Instagram exports: never commit them
+*.zip
+instagram-*/
+
+# Builds and releases
+*.apk
+*.aab
+build/
+.gradle/
+.kotlin/
+captures/
+
+# Local machine
+local.properties
+.DS_Store
+.idea/
+*.iml
+
+# Signing
+*.jks
+*.keystore

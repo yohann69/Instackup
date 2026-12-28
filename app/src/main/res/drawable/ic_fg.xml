@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une boîte d'archive avec un cœur -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.5" android:strokeLineJoin="round"
+        android:pathData="M32,36 h44 v11 h-44 z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.5" android:strokeLineJoin="round"
+        android:pathData="M35.5,47 v25 a4,4 0 0 0 4,4 h29 a4,4 0 0 0 4,-4 v-25" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,70 C47,65 44.5,62 44.5,58.6 C44.5,55.6 46.8,53.5 49.4,53.5 C51.3,53.5 53,54.5 54,56.2 C55,54.5 56.7,53.5 58.6,53.5 C61.2,53.5 63.5,55.6 63.5,58.6 C63.5,62 61,65 54,70 z" />
+</vector>
